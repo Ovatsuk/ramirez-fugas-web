@@ -1,0 +1,8 @@
+{
+  "items": [
+    {"title":"Detección acústica","description":"Escucha y análisis de sonidos asociados a fugas en tuberías y redes hidráulicas.","category":"Acústica","visible":true},
+    {"title":"Termografía","description":"Lectura de diferencias térmicas que pueden ayudar a identificar humedad o filtraciones.","category":"Termografía","visible":true},
+    {"title":"Pruebas de presión","description":"Evaluación de la estabilidad y comportamiento de presión en tramos de instalación.","category":"Presión","visible":true},
+    {"title":"Medición de humedad","description":"Revisión de superficies y zonas afectadas para complementar el diagnóstico.","category":"Humedad","visible":true}
+  ]
+}
