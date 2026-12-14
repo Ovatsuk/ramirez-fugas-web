@@ -3,16 +3,13 @@ backend:
   name: github
   repo: Ovatsuk/ramirez-fugas-web
   branch: main
-  base_url: https://ramirez-fugas-oauth.contactobangvisual.workers.dev
+  base_url: https://ramirez-fugas-oauth.contactobangaudiovisual.workers.dev
   auth_endpoint: auth
 
 media_folder: "assets/uploads"
 public_folder: "/assets/uploads"
 
-media_library:
-  name: default
-
-site_url: https://ramirezufugas.mx
+site_url: https://ramirezfugas.mx
 locale: "es"
 
 collections:
