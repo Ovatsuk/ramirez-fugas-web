@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "visible": true,
+      "description": "Localización de fugas de agua en tuberías ocultas mediante tecnología de detección acústica con geófono. Identificamos posibles puntos de pérdida sin necesidad de romper innecesariamente pisos o paredes.\n\n\n\n",
+      "title": "Detección de fugas en tuberías",
+      "category": "Tuberias"
+    },
+    {
+      "visible": true,
+      "title": "Detección de humedad en pisos y paredes",
+      "description": "Inspección de pisos, muros y superficies para identificar zonas con presencia de humedad que podrían estar relacionadas con filtraciones o fugas de agua ocultas.",
+      "category": "Humedad"
+    },
+    {
+      "visible": true,
+      "title": "Detección de filtraciones con cámara térmica",
+      "description": "Evaluación mediante cámara termográfica para identificar anomalías de temperatura asociadas a posibles filtraciones y humedad en paredes, pisos y otras estructuras.\n",
+      "category": "Termografía"
+    },
+    {
+      "visible": true,
+      "title": "Diagnóstico y localización de fugas ocultas",
+      "description": "Evaluación técnica utilizando geófono, cámara termográfica y detector de humedad. Combinamos las herramientas según las características del problema para localizar posibles fugas y orientar una intervención precisa.",
+      "category": "Diagnóstico"
+    }
+  ]
+}
