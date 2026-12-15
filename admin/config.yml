@@ -3,7 +3,7 @@ backend:
   name: github
   repo: Ovatsuk/ramirez-fugas-web
   branch: main
-  base_url: https://ramirez-fugas-oauth.contactobangaudiovisual.workers.dev
+  base_url: https://ramirez-fugas-oauth.contactobangvisual.workers.dev
   auth_endpoint: auth
 
 media_folder: "assets/uploads"
